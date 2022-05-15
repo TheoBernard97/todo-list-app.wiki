@@ -13,7 +13,6 @@ You need Node to install the project.
 Check if Node.js is well installed on your system by running the following command line:
 
 ```bash
-# Check if Node.js is well installed
 $ node -v
 ```
 
