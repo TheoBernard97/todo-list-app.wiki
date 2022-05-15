@@ -6,7 +6,7 @@
 
 ## Setup
 
-You need Node to install the project.
+You need Node to run the tests.
 
 [Install nodejs macOS and windows](https://nodejs.org/en/download/)
 
