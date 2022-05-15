@@ -1,8 +1,8 @@
-Welcome to the todo-list-app wiki!
+# Welcome to the todo-list-app wiki!
 
-1. Features
-2. Technical documentation
-3. Performance audit
+1. [Features](https://github.com/TheoBernard97/todo-list-app/wiki/1.-Features)
+2. [Technical documentation](https://github.com/TheoBernard97/todo-list-app/wiki/2.-Technical-documentation)
+3. [Performance audit](https://github.com/TheoBernard97/todo-list-app/wiki/3.-Performance-audit)
 
 ## Setup
 
