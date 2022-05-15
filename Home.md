@@ -32,7 +32,6 @@ cd todo-list-app
 - Install the dependencies:
 
 ```bash
-# install dependencies
 $ npm install
 ```
 
